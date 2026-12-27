@@ -740,7 +740,7 @@ footer small{display:block;margin-top:36px;color:var(--muted);font-size:13.5px}
     $('follow').addEventListener('click',function(){pick=(pick+7)%(NC*NS);s.kick()});
     // Until someone takes the slider, scrolling climbs the hierarchy.
     function climb(){if(touched||reduce)return;var b=cv.getBoundingClientRect(),vh=innerHeight;
-      var p=(vh*.72-(b.top+b.height/2))/(vh*.42);p=Math.max(0,Math.min(1,p))*3;
+      var p=(vh*.98-(b.top+b.height/2))/(vh*.42);p=Math.max(0,Math.min(1,p))*3;
       if(Math.abs(p-target)>.004){target=p;slider.value=p;s.kick()}}
     addEventListener('scroll',climb,{passive:true});
     s.start(); climb();
